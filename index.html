@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoTech - Future Is Now</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <div class="loader-text">Loading...</div>
+        </div>
+    </div>
+
+    <!-- Particle Background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">NeoTech</span>
+                <span class="logo-tagline">Innovation Hub</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#showcase" class="nav-link">Showcase</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                <li><a href="#team" class="nav-link">Team</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="cta-btn">Get Started</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">🚀 New: AI-Powered Solutions</div>
+                <h1 class="glitch" data-text="Welcome to the Future">Welcome to the Future</h1>
+                <p class="hero-subtitle">Experience the next generation of digital innovation with cutting-edge technology and immersive design</p>
+                <div class="hero-buttons">
+                    <button class="primary-btn" id="exploreBtn">
+                        <span>Explore Now</span>
+                        <svg class="btn-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                    <button class="secondary-btn" id="demoBtn">
+                        <span>▶</span> Watch Demo
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-value">10K+</span>
+                        <span class="stat-label">Active Users</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">99.9%</span>
+                        <span class="stat-label">Uptime</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">24/7</span>
+                        <span class="stat-label">Support</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="card-icon">⚡</span>
+                        <span class="card-text">Fast</span>
+                    </div>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="card-icon">🔒</span>
+                        <span class="card-text">Secure</span>
+                    </div>
+                </div>
+                <div class="floating-card card-3">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="card-icon">🚀</span>
+                        <span class="card-text">Powerful</span>
+                    </div>
+                </div>
+                <div class="hero-shape shape-1"></div>
+                <div class="hero-shape shape-2"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="arrow-down"></div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-icon">👥</div>
+                    <h3 class="stat-number" data-target="50000">0</h3>
+                    <p>Happy Customers</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">🏆</div>
+                    <h3 class="stat-number" data-target="120">0</h3>
+                    <p>Awards Won</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">💼</div>
+                    <h3 class="stat-number" data-target="500">0</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">⭐</div>
+                    <h3 class="stat-number" data-target="98">0</h3>
+                    <p>Satisfaction Rate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Why Choose Us</span>
+                <h2 class="section-title">Cutting-Edge Features</h2>
+                <p class="section-subtitle">Discover the powerful features that set us apart from the competition</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-tilt>
+                    <div class="feature-header">
+                        <div class="feature-icon">⚡</div>
+                        <span class="feature-badge">Popular</span>
+                    </div>
+                    <h3>Lightning Fast</h3>
+                    <p>Experience unparalleled speed and performance with our optimized technology stack</p>
+                    <div class="feature-stats">
+                        <span class="stat-number" data-target="99">0</span>
+                        <span class="stat-label">% Uptime</span>
+                    </div>
+                    <ul class="feature-list">
+                        <li>✓ Instant loading times</li>
+                        <li>✓ CDN powered delivery</li>
+                        <li>✓ Optimized infrastructure</li>
+                    </ul>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-header">
+                        <div class="feature-icon">🔒</div>
+                        <span class="feature-badge">Secure</span>
+                    </div>
+                    <h3>Ultra Secure</h3>
+                    <p>Military-grade encryption ensures your data stays protected at all times</p>
+                    <div class="feature-stats">
+                        <span class="stat-number" data-target="256">0</span>
+                        <span class="stat-label">-bit Encryption</span>
+                    </div>
+                    <ul class="feature-list">
+                        <li>✓ End-to-end encryption</li>
+                        <li>✓ Regular security audits</li>
+                        <li>✓ GDPR compliant</li>
+                    </ul>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-header">
+                        <div class="feature-icon">🚀</div>
+                        <span class="feature-badge">AI-Powered</span>
+                    </div>
+                    <h3>Next-Gen AI</h3>
+                    <p>Powered by advanced artificial intelligence for smarter solutions</p>
+                    <div class="feature-stats">
+                        <span class="stat-number" data-target="10">0</span>
+                        <span class="stat-label">x Faster</span>
+                    </div>
+                    <ul class="feature-list">
+                        <li>✓ Machine learning algorithms</li>
+                        <li>✓ Predictive analytics</li>
+                        <li>✓ Smart automation</li>
+                    </ul>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-header">
+                        <div class="feature-icon">🌐</div>
+                        <span class="feature-badge">Global</span>
+                    </div>
+                    <h3>Global Reach</h3>
+                    <p>Connect with users worldwide through our distributed network</p>
+                    <div class="feature-stats">
+                        <span class="stat-number" data-target="150">0</span>
+                        <span class="stat-label">+ Countries</span>
+                    </div>
+                    <ul class="feature-list">
+                        <li>✓ Multi-language support</li>
+                        <li>✓ Local data centers</li>
+                        <li>✓ 24/7 availability</li>
+                    </ul>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-header">
+                        <div class="feature-icon">📊</div>
+                        <span class="feature-badge">Analytics</span>
+                    </div>
+                    <h3>Advanced Analytics</h3>
+                    <p>Get deep insights with real-time analytics and reporting tools</p>
+                    <div class="feature-stats">
+                        <span class="stat-number" data-target="100">0</span>
+                        <span class="stat-label">+ Metrics</span>
+                    </div>
+                    <ul class="feature-list">
+                        <li>✓ Real-time dashboards</li>
+                        <li>✓ Custom reports</li>
+                        <li>✓ Data visualization</li>
+                    </ul>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-header">
+                        <div class="feature-icon">🎨</div>
+                        <span class="feature-badge">Design</span>
+                    </div>
+                    <h3>Beautiful Design</h3>
+                    <p>Modern, intuitive interfaces designed for maximum user engagement</p>
+                    <div class="feature-stats">
+                        <span class="stat-number" data-target="95">0</span>
+                        <span class="stat-label">% User Love</span>
+                    </div>
+                    <ul class="feature-list">
+                        <li>✓ Responsive layouts</li>
+                        <li>✓ Dark mode support</li>
+                        <li>✓ Accessibility first</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Showcase Section -->
+    <section id="showcase" class="showcase">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Explore our portfolio of innovative solutions and success stories</p>
+            </div>
+            <div class="showcase-grid">
+                <div class="showcase-item">
+                    <div class="showcase-image">
+                        <div class="showcase-overlay">
+                            <h3>E-Commerce Platform</h3>
+                            <p>Modern shopping experience</p>
+                            <button class="view-btn">View Project →</button>
+                        </div>
+                    </div>
+                    <div class="showcase-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">MongoDB</span>
+                    </div>
+                </div>
+                <div class="showcase-item">
+                    <div class="showcase-image">
+                        <div class="showcase-overlay">
+                            <h3>AI Dashboard</h3>
+                            <p>Real-time analytics platform</p>
+                            <button class="view-btn">View Project →</button>
+                        </div>
+                    </div>
+                    <div class="showcase-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">TensorFlow</span>
+                        <span class="tag">D3.js</span>
+                    </div>
+                </div>
+                <div class="showcase-item">
+                    <div class="showcase-image">
+                        <div class="showcase-overlay">
+                            <h3>Mobile App</h3>
+                            <p>Cross-platform solution</p>
+                            <button class="view-btn">View Project →</button>
+                        </div>
+                    </div>
+                    <div class="showcase-tags">
+                        <span class="tag">React Native</span>
+                        <span class="tag">Firebase</span>
+                        <span class="tag">Redux</span>
+                    </div>
+                </div>
+                <div class="showcase-item">
+                    <div class="showcase-image">
+                        <div class="showcase-overlay">
+                            <h3>Blockchain Platform</h3>
+                            <p>Decentralized finance app</p>
+                            <button class="view-btn">View Project →</button>
+                        </div>
+                    </div>
+                    <div class="showcase-tags">
+                        <span class="tag">Solidity</span>
+                        <span class="tag">Web3</span>
+                        <span class="tag">Ethereum</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Pricing Plans</span>
+                <h2 class="section-title">Choose Your Plan</h2>
+                <p class="section-subtitle">Flexible pricing options to suit businesses of all sizes</p>
+            </div>
+            <div class="pricing-toggle">
+                <span class="toggle-label">Monthly</span>
+                <label class="switch">
+                    <input type="checkbox" id="pricingToggle">
+                    <span class="slider"></span>
+                </label>
+                <span class="toggle-label">Yearly <span class="save-badge">Save 20%</span></span>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <p>Perfect for individuals</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount" data-monthly="29" data-yearly="279">29</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 10 Projects</li>
+                        <li>✓ 50GB Storage</li>
+                        <li>✓ Basic Support</li>
+                        <li>✓ Email Integration</li>
+                        <li>✓ SSL Certificate</li>
+                        <li class="disabled">✗ Priority Support</li>
+                        <li class="disabled">✗ Advanced Analytics</li>
+                    </ul>
+                    <button class="pricing-btn">Get Started</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Professional</h3>
+                        <p>Best for growing teams</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount" data-monthly="79" data-yearly="759">79</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Unlimited Projects</li>
+                        <li>✓ 500GB Storage</li>
+                        <li>✓ Priority Support</li>
+                        <li>✓ Email Integration</li>
+                        <li>✓ SSL Certificate</li>
+                        <li>✓ Advanced Analytics</li>
+                        <li>✓ Custom Domain</li>
+                        <li>✓ API Access</li>
+                    </ul>
+                    <button class="pricing-btn primary">Get Started</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <p>For large organizations</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount" data-monthly="199" data-yearly="1910">199</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Unlimited Everything</li>
+                        <li>✓ Unlimited Storage</li>
+                        <li>✓ 24/7 Dedicated Support</li>
+                        <li>✓ Email Integration</li>
+                        <li>✓ SSL Certificate</li>
+                        <li>✓ Advanced Analytics</li>
+                        <li>✓ Custom Domain</li>
+                        <li>✓ API Access</li>
+                        <li>✓ White Label</li>
+                        <li>✓ SLA Guarantee</li>
+                    </ul>
+                    <button class="pricing-btn">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Testimonials</span>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-subtitle">Don't just take our word for it - hear from our satisfied customers</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-track">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"NeoTech transformed our business with their innovative solutions. The results exceeded our expectations!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">JD</div>
+                            <div class="author-info">
+                                <h4>John Doe</h4>
+                                <p>CEO, TechCorp</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Outstanding service and support. The team is professional, responsive, and truly cares about client success."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SM</div>
+                            <div class="author-info">
+                                <h4>Sarah Miller</h4>
+                                <p>CTO, InnovateLabs</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"The best investment we've made. Incredible ROI and a platform that scales with our growth."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MJ</div>
+                            <div class="author-info">
+                                <h4>Michael Johnson</h4>
+                                <p>Founder, StartupHub</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Exceptional quality and attention to detail. NeoTech delivers on every promise and more."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">EB</div>
+                            <div class="author-info">
+                                <h4>Emily Brown</h4>
+                                <p>Director, GlobalTech</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn prev">‹</button>
+                    <button class="slider-btn next">›</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Team</span>
+                <h2 class="section-title">Meet The Experts</h2>
+                <p class="section-subtitle">Talented individuals driving innovation forward</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-image">
+                        <div class="team-avatar">AS</div>
+                        <div class="team-social">
+                            <a href="#" class="social-link">𝕏</a>
+                            <a href="#" class="social-link">in</a>
+                            <a href="#" class="social-link">📧</a>
+                        </div>
+                    </div>
+                    <h3>Alex Smith</h3>
+                    <p class="team-role">Chief Executive Officer</p>
+                    <p class="team-bio">Visionary leader with 15+ years in tech innovation</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-image">
+                        <div class="team-avatar">LC</div>
+                        <div class="team-social">
+                            <a href="#" class="social-link">𝕏</a>
+                            <a href="#" class="social-link">in</a>
+                            <a href="#" class="social-link">📧</a>
+                        </div>
+                    </div>
+                    <h3>Lisa Chen</h3>
+                    <p class="team-role">Chief Technology Officer</p>
+                    <p class="team-bio">AI and machine learning expert, PhD in Computer Science</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-image">
+                        <div class="team-avatar">RP</div>
+                        <div class="team-social">
+                            <a href="#" class="social-link">𝕏</a>
+                            <a href="#" class="social-link">in</a>
+                            <a href="#" class="social-link">📧</a>
+                        </div>
+                    </div>
+                    <h3>Ryan Parker</h3>
+                    <p class="team-role">Head of Design</p>
+                    <p class="team-bio">Award-winning designer passionate about user experience</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-image">
+                        <div class="team-avatar">NK</div>
+                        <div class="team-social">
+                            <a href="#" class="social-link">𝕏</a>
+                            <a href="#" class="social-link">in</a>
+                            <a href="#" class="social-link">📧</a>
+                        </div>
+                    </div>
+                    <h3>Nina Kumar</h3>
+                    <p class="team-role">Lead Developer</p>
+                    <p class="team-bio">Full-stack ninja specializing in scalable architectures</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Subscribe to our newsletter and get the latest updates on technology trends</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="primary-btn">Subscribe</button>
+                </form>
+                <p class="newsletter-note">🔒 We respect your privacy. Unsubscribe anytime.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Contact Us</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">We'd love to hear from you. Send us a message!</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <h3>Visit Us</h3>
+                        <p>123 Tech Street<br>Silicon Valley, CA 94025</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📧</div>
+                        <h3>Email Us</h3>
+                        <p>hello@neotech.com<br>support@neotech.com</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📞</div>
+                        <h3>Call Us</h3>
+                        <p>+1 (555) 123-4567<br>Mon-Fri 9am-6pm PST</p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                            <span class="form-line"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder="Subject" required>
+                        <span class="form-line"></span>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        <span class="form-line"></span>
+                    </div>
+                    <button type="submit" class="primary-btn submit-btn">
+                        <span>Send Message</span>
+                        <div class="btn-loader"></div>
+                    </button>
+                </form>
+            </div>
+            <div class="success-message">Message sent successfully! ✓</div>
+        </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">↑</button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>NeoTech</h3>
+                    <p>Building the future, one innovation at a time. Join us on our journey to transform digital experiences.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon">𝕏</a>
+                        <a href="#" class="social-icon">in</a>
+                        <a href="#" class="social-icon">f</a>
+                        <a href="#" class="social-icon">📷</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#press">Press Kit</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#docs">Documentation</a></li>
+                        <li><a href="#support">Support Center</a></li>
+                        <li><a href="#api">API Reference</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                        <li><a href="#cookies">Cookie Policy</a></li>
+                        <li><a href="#gdpr">GDPR</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 NeoTech. All rights reserved. Crafted with ❤️ in Silicon Valley</p>
+                <div class="footer-badges">
+                    <span class="badge">🔒 Secure</span>
+                    <span class="badge">✓ Trusted</span>
+                    <span class="badge">🌟 Award-Winning</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

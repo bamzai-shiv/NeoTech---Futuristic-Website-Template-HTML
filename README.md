@@ -75,13 +75,10 @@ neotech-website/
 | `style.css` | Full styling with animations and responsive design | ~1200 |
 | `script.js` | All interactive features and animations | ~600 |
 
-## 🚀 Installation & Setup
-
 ### Prerequisites
 - A modern web browser (Chrome, Firefox, Safari, Edge)
 - Text editor (VS Code, Sublime Text, Atom, etc.)
 - Basic understanding of HTML/CSS/JavaScript
-
 
 ## 🌐 Browser Compatibility
 

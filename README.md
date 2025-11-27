@@ -1,4 +1,4 @@
-# 🚀 NeoTech - Futuristic Website Template
+#  NeoTech - Futuristic Website Template
 
 ![Project Status](https://img.shields.io/badge/status-active-success.svg)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
@@ -42,7 +42,7 @@ A modern, aesthetic, and fully functional futuristic website built with pure HTM
 9. **Contact Section** - Contact form with info cards
 10. **Footer** - Comprehensive site links and social media
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **HTML5** - Semantic markup structure
 - **CSS3** - Advanced styling with:
@@ -58,7 +58,7 @@ A modern, aesthetic, and fully functional futuristic website built with pure HTM
   - Event Listeners
   - Smooth Scrolling
 
-## 📂 Project Structure
+##  Project Structure
 neotech-website/
 │
 ├── index.html # Main HTML file
@@ -80,7 +80,7 @@ neotech-website/
 - Text editor (VS Code, Sublime Text, Atom, etc.)
 - Basic understanding of HTML/CSS/JavaScript
 
-## 🌐 Browser Compatibility
+## Browser Compatibility
 
 | Browser | Version | Support |
 |---------|---------|---------|
@@ -92,14 +92,14 @@ neotech-website/
 
 **Note**: Custom cursor is disabled on mobile devices for better UX.
 
-## 📱 Responsive Breakpoints
+##  Responsive Breakpoints
 
 - **Desktop**: 1200px and above
 - **Tablet**: 768px - 1199px
 - **Mobile**: Below 768px
 - **Small Mobile**: Below 480px
 
-## 🎨 Design Features Explained
+##  Design Features Explained
 
 ### Glassmorphism
 background: rgba(255, 255, 255, 0.1);
@@ -107,7 +107,7 @@ backdrop-filter: blur(10px);
 border: 1px solid rgba(255, 255, 255, 0.2);
 
 
-## 📝 License
+##  License
 
 This project is **open source** and available under the [MIT License](https://opensource.org/licenses/MIT).
 
@@ -115,20 +115,4 @@ MIT License
 
 Copyright (c) 2025 NeoTech
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-
-⭐ **Star this project if you find it helpful!**
-
-Made with ❤️ by [Shiv Bamzai] | 2025
+Made with ❤️ by Shiv Bamzai | 2025
